@@ -1,0 +1,1 @@
+Create a public page that shows a Google Forms response list. Prefill three fictional responses for Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC, each with a status. Changing a status downloads an updated record. Do not connect a live Google Forms account. No login.
